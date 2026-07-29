@@ -1,5 +1,15 @@
 ## Hi, I'm Hassan — Embedded Systems & AIoT Firmware Engineer
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0EA5A5,100:1E6FEB&height=160&section=header&text=Hassan&fontSize=38&fontColor=FFFFFF&fontAlignY=32&desc=Embedded%20Systems%20%26%20AIoT%20Firmware%20Engineer&descAlignY=55&descSize=18&animation=fadeIn" width="100%"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=1000&color=0EA5A5&center=true&vCenter=true&width=760&lines=Board%20bring-up%20%C2%B7%20Driver%20development%20%C2%B7%20RTOS%20tasks%20%C2%B7%20Secure%20OTA;HAL/LL%20drivers%20%C2%B7%20DMA%20%C2%B7%20ISR%20design%20%C2%B7%20Power%20%26%20memory%20tuning;BLE%20%C2%B7%20Wi-Fi%20%C2%B7%20MQTT%20%C2%B7%20Modbus%20%C2%B7%20CAN%20%C2%B7%20RS-485%20%C2%B7%20I2C%20%C2%B7%20SPI%20%C2%B7%20TCP/IP;TensorFlow%20%C2%B7%20PyTorch%20%C2%B7%20Edge%20Analytics%20%C2%B7%20Model%20Training;Siemens%20%26%20Mitsubishi%20PLCs%20%C2%B7%20SCADA%20Connectivity" />
+</p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
+
 I build **embedded/AIoT systems end-to-end**: board bring-up, driver development, RTOS tasks, protocol stacks, and secure OTA → up through **edge analytics, ML model deployment, and lightweight dashboards**.  
 Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations** (PLCs, SCADA), with deep experience in **debugging, optimization, model training, and production hardening**.
 
@@ -9,7 +19,7 @@ Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations*
 - 🧠 **ML Expertise:** data preprocessing, model training (classification, regression, CV), TensorFlow/PyTorch  
 - 🏭 **Industrial:** Siemens/Mitsubishi PLCs, SCADA connectivity, field deployments
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
 
 ### 🔌 Microcontrollers & Boards
 ![STM32 (Blue/Black Pill, Nucleo)](https://img.shields.io/badge/STM32_Blue/Black_Pill_&_Nucleo-03234B?logo=stmicroelectronics&logoColor=white&style=for-the-badge)
@@ -22,7 +32,7 @@ Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations*
 ![ATmega16](https://img.shields.io/badge/ATmega16-A81C07?logo=microchip&logoColor=white&style=for-the-badge)
 ![PIC18F452](https://img.shields.io/badge/PIC18F452-A81C07?logo=microchip&logoColor=white&style=for-the-badge)
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
 
 ### 🧠 RTOS & Embedded Frameworks
 ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-3C6E71?logo=freertos&logoColor=white&style=for-the-badge)
@@ -32,7 +42,7 @@ Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations*
 ![Arduino Core](https://img.shields.io/badge/Arduino_Core-00979D?logo=arduino&logoColor=white&style=for-the-badge)
 ![nRF Connect SDK](https://img.shields.io/badge/nRF_Connect_SDK-00A9E0?logo=nordicsemiconductor&logoColor=white&style=for-the-badge)
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
 
 ### 🧰 Toolchains, IDEs & Debug
 ![STM32 CubeMX](https://img.shields.io/badge/STM32_CubeMX-03234B?logo=stmicroelectronics&logoColor=white&style=for-the-badge)
@@ -51,7 +61,7 @@ Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations*
 ![GDB](https://img.shields.io/badge/GDB-6D4C41?style=for-the-badge)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white&style=for-the-badge)
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
 
 ### 🧩 Connectivity & Industrial Protocols
 ![Bluetooth LE](https://img.shields.io/badge/Bluetooth_LE-0082FC?logo=bluetooth&logoColor=white&style=for-the-badge)
@@ -64,7 +74,7 @@ Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations*
 ![SPI](https://img.shields.io/badge/SPI-3A0CA3?style=for-the-badge)
 ![TCP/IP](https://img.shields.io/badge/TCP/IP-0B7285?style=for-the-badge)
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
 
 ### 📊 Machine Learning, Data & AIoT
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
@@ -77,7 +87,7 @@ Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations*
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white&style=for-the-badge)
 ![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?logo=googlecolab&logoColor=white&style=for-the-badge)
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
 
 ### 💻 Programming
 ![C (Embedded)](https://img.shields.io/badge/C_(Embedded)-00599C?logo=c&logoColor=white&style=for-the-badge)
@@ -90,9 +100,13 @@ Strong in **STM32 / ESP32 / RPI / nRF / Arduino** and **industrial integrations*
 ![React Native](https://img.shields.io/badge/React_Native-20232A?logo=react&logoColor=61DAFB&style=for-the-badge)
 ![Ladder Logic](https://img.shields.io/badge/Ladder_Logic-0F766E?style=for-the-badge)
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4"/></p>
 
 ### 🏭 PLCs & SCADA
 ![Siemens (Simatic Manager)](https://img.shields.io/badge/Siemens_Simatic_Manager-009999?logo=siemens&logoColor=white&style=for-the-badge)
 ![Mitsubishi (FX/TRn)](https://img.shields.io/badge/Mitsubishi_PLC_Tools-B90000?style=for-the-badge)
 ![SCADA](https://img.shields.io/badge/SCADA-0B7285?style=for-the-badge)
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0EA5A5,100:1E6FEB&height=120&section=footer" width="100%"/>
+</p>
